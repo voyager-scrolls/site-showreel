@@ -1,0 +1,809 @@
+/* Matobo House — type-led hotel page.
+   Direction: granite and ochre, square corners, no photography. */
+
+:root {
+  --granite: #35352F;
+  --granite-deep: #26261F;
+  --stone: #6B6A62;
+  --bone: #F2EDE4;
+  --bone-dim: #E9E2D6;
+  --ochre: #B4743A;
+  --ochre-soft: #C2874E;
+  --line: rgba(53, 53, 47, 0.14);
+  --line-strong: rgba(53, 53, 47, 0.28);
+  --line-bone: rgba(242, 237, 228, 0.16);
+  --gutter: clamp(20px, 5vw, 72px);
+  --measure: 1200px;
+  --ease: cubic-bezier(.2, .7, .2, 1);
+  --serif: "Instrument Serif", "Iowan Old Style", Georgia, serif;
+  --sans: "Archivo", "Helvetica Neue", Arial, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body {
+  margin: 0;
+  background: var(--bone);
+  color: var(--granite);
+  font-family: var(--sans);
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* fine grain, so the flat bone never reads as a default background */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: none;
+  opacity: .045;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+img, svg { display: block; max-width: 100%; }
+
+h1, h2, h3 { margin: 0; font-weight: 400; }
+
+p { margin: 0 0 1.1em; }
+p:last-child { margin-bottom: 0; }
+
+a { color: inherit; }
+
+:focus-visible {
+  outline: 2px solid var(--ochre);
+  outline-offset: 3px;
+}
+
+.skip {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  padding: 12px 18px;
+  background: var(--granite);
+  color: var(--bone);
+  font-size: 12px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  z-index: 100;
+}
+.skip:focus { left: 12px; top: 12px; }
+
+/* ---------- header ---------- */
+
+.top {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 10;
+  display: flex;
+  align-items: baseline;
+  gap: 32px;
+  padding: 28px var(--gutter);
+}
+
+.wordmark {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.top nav {
+  display: flex;
+  gap: 28px;
+  margin-left: auto;
+  font-size: 11px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+
+.top nav a {
+  text-decoration: none;
+  color: var(--stone);
+  padding-bottom: 2px;
+  border-bottom: 1px solid transparent;
+  white-space: nowrap;
+  transition: color .25s, border-color .25s;
+}
+.top nav a:hover { color: var(--granite); border-bottom-color: var(--ochre); }
+
+.book-link {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding-bottom: 3px;
+  border-bottom: 1px solid var(--ochre);
+}
+
+/* ---------- hero ---------- */
+
+.hero {
+  position: relative;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(120px, 18vh, 200px) var(--gutter) clamp(48px, 8vh, 96px);
+}
+
+.hero > .hero-inner {
+  width: 100%;
+  max-width: var(--measure);
+  margin-inline: auto;
+  position: relative;
+  z-index: 1;
+}
+
+/* A stipple field behind the right half of the hero, like a survey drawing. The canvas
+   background is exactly --bone, so it has no edge; the mask dissolves the dots before
+   they reach the type. Desktop only, and only when the visitor wants movement. */
+.vanta-dots {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: 58%;
+  max-width: 880px;
+  opacity: 0;
+  transition: opacity 1.8s var(--ease);
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 42%);
+  mask-image: linear-gradient(to right, transparent 0, #000 42%);
+}
+
+.vanta-dots.is-on { opacity: .5; }
+
+@media (max-width: 900px) {
+  .vanta-dots { display: none; }
+}
+
+.eyebrow,
+.foot-label,
+.facts dt,
+.grid dt,
+.contact dt {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  color: var(--stone);
+}
+
+.eyebrow { margin-bottom: clamp(20px, 4vh, 40px); }
+
+h1 {
+  font-family: var(--serif);
+  font-size: clamp(4rem, 12.5vw, 10.5rem);
+  line-height: .86;
+  letter-spacing: -.02em;
+  margin-bottom: clamp(24px, 4vh, 40px);
+}
+
+/* Each line is its own block so the two words can be staged independently. */
+.ln { display: block; }
+
+.rule {
+  width: 64px;
+  height: 1px;
+  background: var(--ochre);
+  margin-bottom: clamp(24px, 4vh, 40px);
+  transform-origin: left center;
+}
+
+.lede {
+  font-size: clamp(1.05rem, 1.7vw, 1.35rem);
+  font-weight: 300;
+  line-height: 1.55;
+  max-width: 44ch;
+  color: var(--stone);
+}
+
+.welcome {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.25rem;
+  color: var(--ochre);
+  margin-top: 8px;
+}
+
+.est {
+  position: absolute;
+  right: calc(var(--gutter) - 8px);
+  bottom: 96px;
+  writing-mode: vertical-rl;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .34em;
+  text-transform: uppercase;
+  color: var(--ochre);
+  opacity: .85;
+}
+
+/* availability strip */
+
+.strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) auto;
+  gap: 24px;
+  align-items: end;
+  margin-top: clamp(40px, 7vh, 72px);
+  padding-top: 22px;
+  border-top: 1px solid var(--line-strong);
+}
+
+.field { display: flex; flex-direction: column; gap: 4px; }
+
+.field label {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--stone);
+}
+
+.field input,
+.field select {
+  appearance: none;
+  border: 0;
+  border-bottom: 1px solid transparent;
+  background: transparent;
+  padding: 6px 0;
+  font-family: var(--sans);
+  font-size: 16px;
+  color: var(--granite);
+  width: 100%;
+  border-radius: 0;
+  transition: border-color .25s;
+}
+.field input:hover,
+.field select:hover { border-bottom-color: var(--line-strong); }
+.field input:focus,
+.field select:focus { outline: none; border-bottom-color: var(--ochre); }
+
+.btn {
+  appearance: none;
+  border: 0;
+  border-radius: 0;
+  background: var(--granite);
+  color: var(--bone);
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  padding: 18px 30px;
+  cursor: pointer;
+  transition: background .25s, color .25s;
+  white-space: nowrap;
+}
+.btn:hover { background: var(--ochre); }
+.btn:active { transform: translateY(1px); }
+
+/* ---------- the house ---------- */
+
+.house {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: clamp(80px, 12vh, 160px) var(--gutter);
+  display: grid;
+  grid-template-columns: 1.15fr .85fr;
+  gap: clamp(48px, 7vw, 96px);
+  align-items: start;
+  border-top: 1px solid var(--line);
+}
+
+h2 {
+  font-family: var(--serif);
+  font-size: clamp(2.25rem, 4.6vw, 3.6rem);
+  line-height: 1.02;
+  letter-spacing: -.01em;
+  margin-bottom: 1em;
+}
+
+.house-copy p { max-width: 52ch; color: var(--stone); }
+.house-copy p:first-of-type { color: var(--granite); font-size: 1.1rem; }
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(4, auto);
+  gap: 28px;
+  margin: clamp(32px, 5vh, 56px) 0 0;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+.facts div { display: flex; flex-direction: column; gap: 2px; }
+.facts dd {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.35rem;
+  line-height: 1.1;
+}
+
+.arcade { margin: 0; color: var(--ochre); justify-self: end; width: min(100%, 360px); }
+.arcade svg { width: 100%; height: auto; }
+.arcade figcaption {
+  margin-top: 16px;
+  font-size: 10px;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--stone);
+}
+
+/* ---------- rooms ---------- */
+
+.rooms {
+  background: var(--granite);
+  color: var(--bone);
+  padding: clamp(80px, 12vh, 160px) var(--gutter);
+}
+
+.rooms-head,
+.room-list {
+  max-width: var(--measure);
+  margin-inline: auto;
+}
+
+.rooms-head {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(24px, 6vw, 96px);
+  align-items: end;
+  margin-bottom: clamp(48px, 8vh, 96px);
+}
+.rooms-head h2 { margin-bottom: 0; }
+.rooms-head p { color: rgba(242, 237, 228, .62); max-width: 40ch; margin: 0 0 .4em; }
+
+.room-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid var(--line-bone);
+}
+
+.room-list li {
+  padding: clamp(28px, 3.4vw, 44px) clamp(20px, 2.6vw, 40px) clamp(28px, 3.4vw, 44px) 0;
+  border-right: 1px solid var(--line-bone);
+  display: flex;
+  flex-direction: column;
+}
+.room-list li:last-child { border-right: 0; padding-right: 0; }
+.room-list li + li { padding-left: clamp(20px, 2.6vw, 40px); }
+
+.num {
+  font-family: var(--serif);
+  font-size: 1rem;
+  color: var(--ochre-soft);
+  margin-bottom: 18px;
+  letter-spacing: .06em;
+}
+
+.room-list h3 {
+  font-family: var(--serif);
+  font-size: clamp(1.5rem, 2.2vw, 1.9rem);
+  line-height: 1.1;
+  margin-bottom: 12px;
+}
+
+.desc { color: rgba(242, 237, 228, .66); font-size: 15px; margin-bottom: 24px; }
+
+.spec {
+  margin: 0 0 28px;
+  display: grid;
+  gap: 6px;
+  font-size: 13px;
+  border-top: 1px solid var(--line-bone);
+  padding-top: 16px;
+}
+.spec div { display: flex; justify-content: space-between; gap: 12px; }
+.spec dt { color: rgba(242, 237, 228, .5); }
+.spec dd { margin: 0; }
+
+.rate {
+  margin-top: auto;
+  font-family: var(--serif);
+  font-size: clamp(1.75rem, 2.6vw, 2.25rem);
+  line-height: 1;
+  color: var(--ochre-soft);
+}
+.rate span {
+  font-family: var(--sans);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: rgba(242, 237, 228, .5);
+  vertical-align: middle;
+}
+
+/* ---------- matobo ---------- */
+
+.matobo {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: clamp(80px, 12vh, 160px) var(--gutter);
+}
+
+.trips { list-style: none; margin: clamp(40px, 6vh, 72px) 0 0; padding: 0; }
+
+.trips li {
+  display: grid;
+  grid-template-columns: minmax(120px, 200px) 1fr;
+  gap: clamp(24px, 5vw, 72px);
+  padding: clamp(28px, 4vh, 44px) 0;
+  border-top: 1px solid var(--line);
+  align-items: start;
+}
+.trips li:last-child { border-bottom: 1px solid var(--line); }
+
+.when { margin: 0; display: flex; align-items: baseline; gap: 8px; }
+.when strong {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(2.75rem, 5.5vw, 4.5rem);
+  line-height: .9;
+  letter-spacing: -.02em;
+}
+.when span {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--stone);
+}
+
+.trips h3 { font-family: var(--serif); font-size: clamp(1.4rem, 2vw, 1.75rem); margin-bottom: 8px; }
+.trips p { color: var(--stone); max-width: 56ch; margin: 0; font-size: 15.5px; }
+
+/* ---------- practicalities ---------- */
+
+.practical {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: 0 var(--gutter) clamp(80px, 12vh, 160px);
+}
+
+.practical h2 { margin-bottom: .5em; }
+.intro { color: var(--stone); max-width: 46ch; margin-bottom: clamp(32px, 5vh, 56px); }
+
+.grid {
+  margin: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: clamp(32px, 6vw, 96px);
+}
+
+.grid > div {
+  padding: 22px 0;
+  border-top: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 16px;
+  align-items: baseline;
+}
+.grid dt { color: var(--ochre); }
+.grid dd { margin: 0; font-size: 15.5px; color: var(--stone); }
+
+/* ---------- booking ---------- */
+
+.booking {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: clamp(80px, 12vh, 160px) var(--gutter);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(48px, 7vw, 96px);
+  border-top: 1px solid var(--line);
+}
+
+.booking-copy > p { color: var(--stone); max-width: 40ch; }
+
+.disclaim {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.05rem;
+  color: var(--ochre);
+  padding: 14px 0 14px 18px;
+  border-left: 1px solid var(--ochre);
+  margin: 28px 0 36px;
+}
+
+.contact { margin: 0; display: grid; gap: 18px; }
+.contact dd { margin: 4px 0 0; font-size: 15px; color: var(--stone); }
+
+.enquiry { display: grid; gap: 22px; align-content: start; }
+.enquiry .row { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+
+.enquiry label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--stone);
+}
+
+.enquiry input,
+.enquiry select,
+.enquiry textarea {
+  appearance: none;
+  width: 100%;
+  border: 0;
+  border-bottom: 1px solid var(--line-strong);
+  border-radius: 0;
+  background: transparent;
+  padding: 9px 0;
+  font-family: var(--sans);
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--granite);
+  transition: border-color .25s;
+}
+.enquiry textarea { resize: vertical; min-height: 76px; border: 1px solid var(--line-strong); padding: 10px; }
+.enquiry input:focus,
+.enquiry select:focus,
+.enquiry textarea:focus { outline: none; border-color: var(--ochre); }
+/* Only after the user has actually interacted: an untouched required field is not an error. */
+.enquiry input:user-invalid,
+.enquiry select:user-invalid,
+.enquiry textarea:user-invalid { border-bottom-color: #A4452F; }
+.enquiry textarea:user-invalid { border-color: #A4452F; }
+
+/* Keep the native date picker quiet instead of the default blue-grey glyph. */
+.enquiry input[type="date"]::-webkit-calendar-picker-indicator,
+.strip input[type="date"]::-webkit-calendar-picker-indicator {
+  opacity: .3;
+  cursor: pointer;
+}
+.enquiry input[type="date"]::-webkit-calendar-picker-indicator:hover,
+.strip input[type="date"]::-webkit-calendar-picker-indicator:hover { opacity: .65; }
+
+.nights { margin: 0; font-family: var(--serif); font-size: 1.1rem; color: var(--ochre); min-height: 1.5em; }
+
+.btn.wide { width: 100%; padding: 20px 30px; }
+
+.status {
+  margin: 0;
+  font-size: 14px;
+  color: var(--granite);
+  padding: 16px 18px;
+  background: var(--bone-dim);
+  border-left: 2px solid var(--ochre);
+  display: none;
+}
+.status.show { display: block; }
+
+/* ---------- guest book ---------- */
+
+.guestbook {
+  background: var(--bone-dim);
+  padding: clamp(80px, 12vh, 160px) var(--gutter);
+}
+
+.gb-inner { max-width: var(--measure); margin-inline: auto; }
+
+.gb-head {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: clamp(28px, 5vw, 64px);
+  align-items: start;
+  margin-bottom: clamp(40px, 6vh, 64px);
+}
+.gb-head h2 { margin-bottom: .45em; }
+.gb-head .intro { margin-bottom: 0; }
+
+.score { text-align: right; padding-top: 4px; }
+.score-num {
+  font-family: var(--serif);
+  font-size: clamp(3.25rem, 5.4vw, 4.5rem);
+  line-height: .85;
+  color: var(--ochre);
+  margin: 0 0 8px;
+}
+.score-meta {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--stone);
+  margin: 0;
+  line-height: 1.9;
+}
+
+.entries {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: clamp(32px, 6vw, 96px);
+}
+
+.entries li {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: clamp(24px, 3.4vh, 34px) 0;
+  border-top: 1px solid var(--line);
+}
+
+.gb-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+}
+.gb-meta .n {
+  font-family: var(--serif);
+  font-size: 1rem;
+  letter-spacing: .06em;
+  color: var(--ochre);
+}
+.gb-meta .rating {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .2em;
+  color: var(--stone);
+}
+
+.entries blockquote { margin: 0; }
+.entries blockquote p {
+  font-family: var(--serif);
+  font-size: clamp(1.15rem, 1.5vw, 1.3rem);
+  line-height: 1.42;
+  color: var(--granite);
+  margin: 0;
+  max-width: 34ch;
+}
+
+.who {
+  margin: 0;
+  font-size: 13px;
+  color: var(--stone);
+  letter-spacing: .01em;
+}
+.who strong { font-weight: 600; color: var(--granite); }
+
+.gb-note {
+  margin: clamp(32px, 5vh, 48px) 0 0;
+  padding-top: 20px;
+  border-top: 1px solid var(--line-strong);
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--stone);
+}
+
+/* ---------- footer ---------- */
+
+footer {
+  background: var(--granite);
+  color: var(--bone);
+  padding: clamp(56px, 8vh, 96px) var(--gutter) 32px;
+}
+
+.foot-grid {
+  max-width: var(--measure);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+  gap: clamp(28px, 5vw, 64px);
+  padding-bottom: clamp(40px, 6vh, 72px);
+}
+
+.foot-mark {
+  font-family: var(--serif);
+  font-size: clamp(2rem, 3vw, 2.75rem);
+  line-height: .95;
+  margin: 0;
+}
+
+footer p { font-size: 14px; color: rgba(242, 237, 228, .68); margin: 8px 0 0; }
+footer .foot-label { color: var(--ochre-soft); margin: 0 0 4px; }
+
+.fine {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding-top: 24px;
+  border-top: 1px solid var(--line-bone);
+  font-size: 11px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: rgba(242, 237, 228, .42);
+}
+
+/* ---------- reveal ----------
+   The page renders on its own. Once the head script has set the .js flag the elements are
+   held at their start state instead, so nothing flashes before the timeline runs; script.js
+   removes the flag again if GSAP failed to load, which restores the page as authored.
+   Only opacity is held here. Travel belongs to GSAP, so the stylesheet and the tween never
+   argue over the same property. */
+
+.js .reveal { opacity: 0; }
+
+/* ---------- narrow ---------- */
+
+/* Header needs its own row well before the layout collapses: five links plus the
+   wordmark and the booking link crowd each other long before 900px. */
+@media (max-width: 980px) {
+  .top { flex-wrap: wrap; row-gap: 14px; padding-block: 22px; }
+  .book-link { margin-left: auto; }
+  .top nav {
+    order: 3;
+    flex-basis: 100%;
+    margin-left: 0;
+    gap: 20px;
+    font-size: 10px;
+    letter-spacing: .12em;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .top nav::-webkit-scrollbar { display: none; }
+  .est { display: none; }
+}
+
+@media (max-width: 900px) {
+  .house { grid-template-columns: 1fr; }
+  .arcade { max-width: 320px; }
+  .rooms-head { grid-template-columns: 1fr; align-items: start; }
+  .room-list { grid-template-columns: 1fr; }
+  .room-list li,
+  .room-list li + li {
+    border-right: 0;
+    padding-left: 0;
+    padding-right: 0;
+    border-bottom: 1px solid var(--line-bone);
+  }
+  .room-list li:last-child { border-bottom: 0; }
+  .grid { grid-template-columns: 1fr; }
+  .entries { grid-template-columns: 1fr; }
+  .entries li:last-child { border-bottom: 1px solid var(--line); }
+  .gb-head { grid-template-columns: 1fr; }
+  .score { text-align: left; display: flex; align-items: baseline; gap: 14px; padding-top: 0; }
+  .score-num { margin: 0; }
+  .score-meta { line-height: 1.2; }
+  .booking { grid-template-columns: 1fr; }
+  .foot-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 760px) {
+  .strip { grid-template-columns: 1fr 1fr; gap: 18px; }
+  .strip .guests { grid-column: 1 / 2; }
+  .strip .btn { grid-column: 1 / -1; }
+  .trips li { grid-template-columns: 1fr; gap: 12px; }
+  .facts { grid-template-columns: 1fr 1fr; }
+  .enquiry .row { grid-template-columns: 1fr; }
+  .foot-grid { grid-template-columns: 1fr; }
+  h1 { font-size: clamp(3.4rem, 17vw, 5rem); }
+}
+
+/* ---------- room spotlight ---------- */
+
+/* After react-bits' SpotlightCard: a soft lamp the pointer drags across each room cell.
+   The span is painted behind the cell's own content by the isolated stacking context,
+   so nothing inside the cell needs to know it exists. */
+.room-list li {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.spot {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .35s var(--ease);
+}

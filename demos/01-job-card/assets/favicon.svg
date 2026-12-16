@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Cartel Constructions">
+  <rect width="64" height="64" fill="#141613"/>
+  <path d="M12 12h40v10H24v20h28v10H12V12Z" fill="#F4F2EC"/>
+  <path d="M44 44h10v10H44z" fill="#F25C1F"/>
+</svg>

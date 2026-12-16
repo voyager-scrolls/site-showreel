@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>72 seconds — the Wow! signal</title>
+<meta name="description" content="On 15 August 1977 a radio telescope in Ohio recorded a signal for 72 seconds. It has never been explained, and it has never repeated.">
+<meta name="theme-color" content="#08090a">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar">
+  <span class="mark">6EQUJ5</span>
+  <nav>
+    <a href="#chart">The chart</a>
+    <a href="#letters">The letters</a>
+    <a href="#silence">The silence</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <p class="eyebrow">Big Ear Radio Observatory · Delaware, Ohio</p>
+    <h1><span class="ln reveal">72</span><span class="ln reveal">seconds</span></h1>
+    <div class="hero-foot">
+      <p class="lede">A telescope recorded thirty times the background noise on a frequency that hydrogen itself broadcasts on. Then it stopped. Nothing has been heard from that patch of sky since.</p>
+      <dl class="stamp">
+        <div><dt>Date</dt><dd>15 August 1977</dd></div>
+        <div><dt>Time</dt><dd>22:16 EST</dd></div>
+        <div><dt>Frequency</dt><dd>1420.4056 MHz</dd></div>
+        <div><dt>Duration</dt><dd>72 s</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="chart" id="chart">
+    <div class="chart-head">
+      <h2>The printout</h2>
+      <p>Big Ear swept the sky by letting the earth turn. A signal therefore rose, peaked and fell over the 72 seconds a source crossed the beam. What the pen drew below is that crossing, one column per 12 seconds, one row per 10 kHz channel.</p>
+    </div>
+
+    <figure class="figure">
+      <canvas id="waterfall" aria-label="A waterfall chart of signal intensity across 36 frequency channels and 6 time steps."></canvas>
+      <div class="readout">
+        <span class="readout-k">second</span>
+        <span class="readout-v" id="r-sec">00</span>
+        <span class="readout-k">intensity</span>
+        <span class="readout-v" id="r-sig">6σ</span>
+        <span class="readout-k">channel</span>
+        <span class="readout-v" id="r-ch">—</span>
+      </div>
+      <figcaption>Digitised from the original chart. Blank cells are the noise floor; the bright column is the signal.</figcaption>
+    </figure>
+  </section>
+
+  <section class="letters" id="letters">
+    <div class="letters-copy">
+      <h2>Why it is letters</h2>
+      <p>The chart had no room for two-digit numbers, so anyone reading it by eye used a single character: 1 to 9 for one to nine, then A for ten, B for eleven, and so on to Z for thirty-five. The pen wrote <em>6EQUJ5</em>.</p>
+      <p>Spelled out, that is six, fourteen, twenty-six, thirty, nineteen, five. The middle of the crossing was thirty times louder than the empty sky beside it.</p>
+    </div>
+    <ol class="decode">
+      <li><span class="ch">6</span><span class="eq">= 6σ</span></li>
+      <li><span class="ch">E</span><span class="eq">= 14σ</span></li>
+      <li><span class="ch">Q</span><span class="eq">= 26σ</span></li>
+      <li><span class="ch">U</span><span class="eq">= 30σ</span></li>
+      <li><span class="ch">J</span><span class="eq">= 19σ</span></li>
+      <li><span class="ch">5</span><span class="eq">= 5σ</span></li>
+    </ol>
+  </section>
+
+  <section class="silence" id="silence">
+    <p class="eyebrow">The part that matters</p>
+    <h2>It never came back.</h2>
+    <div class="silence-cols">
+      <p>Big Ear looked at that coordinate again. And again. Over the following years the same patch of Sagittarius was observed more than a hundred times, with the same receiver, at the same frequency, at the same sensitivity. Nothing.</p>
+      <p>A natural source keeps broadcasting. A satellite moves and shows up somewhere else. An interference signal from the ground repeats when the equipment repeats. This one did none of those things, and in 2017 the most popular explanation — a pair of passing comets — was tested and quietly failed.</p>
+    </div>
+    <div class="tally">
+      <div><span class="tally-n" data-count="72">72</span><span class="tally-k">seconds of signal</span></div>
+      <div><span class="tally-n" data-count="30">30</span><span class="tally-k">times the noise floor</span></div>
+      <div><span class="tally-n" data-count="100" data-suffix="+">100+</span><span class="tally-k">follow-up observations</span></div>
+      <div><span class="tally-n" data-count="0">0</span><span class="tally-k">repeats</span></div>
+    </div>
+  </section>
+
+  <section class="listen">
+    <h2>Hear it</h2>
+    <p class="listen-copy">The signal was never sound. It was a narrow band of radio energy, and this is that band shifted down into hearing — the same rise and fall the pen drew, compressed into twelve seconds.</p>
+    <button class="play" id="play" type="button" aria-pressed="false">
+      <span class="play-icon" aria-hidden="true"></span>
+      <span class="play-label">Play the signal</span>
+    </button>
+    <canvas id="trace" aria-hidden="true"></canvas>
+    <p class="fine">Synthesised in the browser. No recording exists — radio telescopes do not keep audio.</p>
+  </section>
+
+  <footer>
+    <p class="foot-mark">6EQUJ5</p>
+    <p class="foot-note">Big Ear was demolished in 1998; the site is now a golf course. The signal is still unexplained.</p>
+    <p class="foot-fine">A demonstration page. Figures follow the published record of the 1977 Wow! signal.</p>
+  </footer>
+
+</main>
+
+<script src="vendor/lenis.min.js"></script>
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

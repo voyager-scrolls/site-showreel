@@ -1,0 +1,10 @@
+{
+  "name": "site-showreel",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A public showreel of site demos built in the workshop.",
+  "scripts": {
+    "start": "node serve.mjs"
+  }
+}

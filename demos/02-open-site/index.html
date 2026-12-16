@@ -1,0 +1,953 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cartel Constructions — Open Site</title>
+  <meta name="description" content="Cartel Constructions is Bulawayo’s multi-trade crew: building, plumbing, electrical wiring, roofing, solar, geysers, gates, welding, CCTV and more. One quote, one crew, one point of contact.">
+  <meta name="theme-color" content="#e8e6de">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/plex-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar" data-header>
+    <div class="topbar__inner">
+      <a class="brand" href="#top">
+        <span class="brand__mark" aria-hidden="true">C</span>
+        <span class="brand__text">Cartel <span>Constructions</span></span>
+      </a>
+
+      <nav class="topnav" id="primary-nav" aria-label="Primary" data-nav>
+        <a href="#services">Trades</a>
+        <a href="#work">Work</a>
+        <a href="#standard">Standard</a>
+        <a href="#areas">Areas</a>
+        <a href="#notes">Site Notes</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="topbar__actions">
+        <button class="btn btn--ink btn--small" type="button" data-open-quote>Get a quote</button>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" data-menu-toggle>
+          <span class="menu-toggle__lines" aria-hidden="true"></span>
+          <span data-menu-label>Menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <h1 class="sr-only" id="hero-title">Cartel Constructions — one crew, every trade, Bulawayo</h1>
+
+      <div class="hero__top">
+        <p class="hero__kicker"><span class="status-dot" aria-hidden="true"></span> Bulawayo’s multi-trade crew</p>
+        <p class="hero__lede">Ten trades under one roof. One crew on your site. Quoted clearly, finished properly.</p>
+        <div class="hero__cta">
+          <button class="btn btn--orange" type="button" data-open-quote>Start a job card</button>
+          <button class="btn btn--ghost" type="button" data-wa data-wa-message="Hi Cartel Constructions, I would like to ask about a job.">WhatsApp us</button>
+        </div>
+      </div>
+
+      <div class="hero__stage" data-collage>
+        <figure class="photo-card photo-card--a" data-float="0.55">
+          <img src="assets/images/hero.webp" alt="Workers on a concrete slab with steel reinforcing" width="1800" height="1192" fetchpriority="high">
+          <figcaption><span>On site</span> Bulawayo</figcaption>
+        </figure>
+        <figure class="photo-card photo-card--b" data-float="0.9">
+          <img src="assets/images/bathroom.webp" alt="Finished bathroom with walk-in shower, tiling and vanity" width="1400" height="933">
+          <figcaption><span>Renovation</span> Hillside</figcaption>
+        </figure>
+        <figure class="photo-card photo-card--c" data-float="0.7">
+          <img src="assets/images/solar.webp" alt="Solar panels mounted on a tiled roof" width="1400" height="1050">
+          <figcaption><span>Solar &amp; backup</span> Burnside</figcaption>
+        </figure>
+        <figure class="photo-card photo-card--d" data-float="1.1">
+          <img src="assets/images/gate.webp" alt="Dark sliding steel driveway gate" width="1280" height="1024">
+          <figcaption><span>Gate install</span> Belmont</figcaption>
+        </figure>
+        <figure class="photo-card photo-card--e" data-float="0.8">
+          <img src="assets/images/plumbing.webp" alt="Plumber at work in a bathroom" width="1200" height="800">
+          <figcaption><span>Plumbing</span> On call</figcaption>
+        </figure>
+        <figure class="photo-card photo-card--f" data-float="0.65">
+          <img src="assets/images/welding.webp" alt="Welder at work with bright sparks and smoke" width="1280" height="853">
+          <figcaption><span>Welding</span> Workshop</figcaption>
+        </figure>
+
+        <div class="spin-badge" aria-hidden="true">
+          <svg viewBox="0 0 120 120">
+            <defs>
+              <path id="badge-circle" d="M 60,60 m -44,0 a 44,44 0 1,1 88,0 a 44,44 0 1,1 -88,0"></path>
+            </defs>
+            <circle cx="60" cy="60" r="58"></circle>
+            <text>
+              <textPath href="#badge-circle" startOffset="0">ONE CREW · EVERY TRADE · ONE NUMBER · </textPath>
+            </text>
+          </svg>
+          <span class="spin-badge__core">10</span>
+        </div>
+      </div>
+
+      <div class="hero__wordmark" aria-hidden="true">CARTEL</div>
+    </section>
+
+    <!-- TICKER -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>Building &amp; renovations</span><i>✳</i>
+        <span>Plumbing &amp; water</span><i>✳</i>
+        <span>Roofing &amp; gutters</span><i>✳</i>
+        <span>Electrical wiring</span><i>✳</i>
+        <span>Solar &amp; backup</span><i>✳</i>
+        <span>Geysers</span><i>✳</i>
+        <span>Tiling &amp; painting</span><i>✳</i>
+        <span>Windows &amp; doors</span><i>✳</i>
+        <span>Gate installation</span><i>✳</i>
+        <span>Welding &amp; metalwork</span><i>✳</i>
+        <span>CCTV &amp; security</span><i>✳</i>
+        <span>Building &amp; renovations</span><i>✳</i>
+        <span>Plumbing &amp; water</span><i>✳</i>
+        <span>Roofing &amp; gutters</span><i>✳</i>
+        <span>Electrical wiring</span><i>✳</i>
+        <span>Solar &amp; backup</span><i>✳</i>
+        <span>Geysers</span><i>✳</i>
+        <span>Tiling &amp; painting</span><i>✳</i>
+        <span>Windows &amp; doors</span><i>✳</i>
+        <span>Gate installation</span><i>✳</i>
+        <span>Welding &amp; metalwork</span><i>✳</i>
+        <span>CCTV &amp; security</span><i>✳</i>
+      </div>
+    </div>
+
+    <!-- INTRO -->
+    <section class="intro section" id="about" aria-labelledby="intro-title">
+      <div class="wrap intro__grid">
+        <h2 class="display intro__title reveal" id="intro-title">One quote.<br>One crew.<br><span>One point of contact.</span></h2>
+        <div class="intro__body reveal">
+          <p class="lead">Most jobs don’t need five different contractors and a fortnight of phone calls. They need one team that can handle the plumbing, the wiring, the roof and the finishes — and tell you the truth about what it will take.</p>
+          <p>Cartel Constructions brings the main trades under one roof. Send a few photos on WhatsApp, tell us what needs sorting, and we’ll scope the work, price it clearly and put the right people on site.</p>
+          <ul class="audience" aria-label="Who we work with">
+            <li>Homeowners</li>
+            <li>Landlords &amp; agents</li>
+            <li>Diaspora owners</li>
+            <li>Builders &amp; contractors</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services section" id="services" aria-labelledby="services-title">
+      <div class="wrap services__layout">
+        <div class="services__aside">
+          <p class="eyebrow">What we do</p>
+          <h2 class="display services__title reveal" id="services-title">Ten trades.<br>One index.</h2>
+          <p class="services__copy reveal">Tap a trade to see what’s included. If your job crosses trades — and most do — we put it all on one quote and one schedule.</p>
+          <button class="btn btn--ink reveal" type="button" data-open-quote>Build a job card</button>
+        </div>
+
+        <div class="service-list" data-accordion>
+          <article class="service is-open" data-service-item>
+            <h3>
+              <button class="service__trigger" type="button" aria-expanded="true" aria-controls="svc-1" id="svc-btn-1">
+                <span class="service__num">01</span>
+                <span class="service__name">Building &amp; renovations</span>
+                <span class="service__teaser">New builds, extensions, plaster, ceilings, paving.</span>
+                <span class="service__plus" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="service__panel" id="svc-1" role="region" aria-labelledby="svc-btn-1">
+              <div class="service__inner">
+                <div class="service__grid">
+                  <figure class="service__media"><img src="assets/images/building.webp" alt="Construction site with concrete structure and workers" width="1400" height="933" loading="lazy"></figure>
+                  <div class="service__detail">
+                    <p>From a new room to a full build, we handle the structure and the finishing trades around it.</p>
+                    <ul>
+                      <li>New builds &amp; extensions</li>
+                      <li>Plastering, screeding &amp; ceilings</li>
+                      <li>Paving, slabs &amp; general building</li>
+                    </ul>
+                    <div class="service__actions">
+                      <button class="link-btn" type="button" data-open-quote data-service="Building &amp; renovations">Add to a job card</button>
+                      <button class="link-quiet" type="button" data-wa data-wa-message="Hi Cartel Constructions, I would like to ask about building or renovation work.">Ask on WhatsApp</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="service" data-service-item>
+            <h3>
+              <button class="service__trigger" type="button" aria-expanded="false" aria-controls="svc-2" id="svc-btn-2">
+                <span class="service__num">02</span>
+                <span class="service__name">Plumbing &amp; water</span>
+                <span class="service__teaser">Leaks, drains, bathrooms, tanks, pressure pumps.</span>
+                <span class="service__plus" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="service__panel" id="svc-2" role="region" aria-labelledby="svc-btn-2">
+              <div class="service__inner">
+                <div class="service__grid">
+                  <figure class="service__media"><img src="assets/images/plumbing.webp" alt="Plumber repairing a bathroom" width="1200" height="800" loading="lazy"></figure>
+                  <div class="service__detail">
+                    <p>Drips, bursts, blocked drains or a bathroom that needs redoing — we find the problem and fix it properly.</p>
+                    <ul>
+                      <li>Leak, burst &amp; drain repairs</li>
+                      <li>Bathroom &amp; kitchen plumbing</li>
+                      <li>Water tanks, pressure pumps &amp; pipework</li>
+                    </ul>
+                    <div class="service__actions">
+                      <button class="link-btn" type="button" data-open-quote data-service="Plumbing &amp; water">Add to a job card</button>
+                      <button class="link-quiet" type="button" data-wa data-wa-message="Hi Cartel Constructions, I have a plumbing or water problem.">Ask on WhatsApp</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="service" data-service-item>
+            <h3>
+              <button class="service__trigger" type="button" aria-expanded="false" aria-controls="svc-3" id="svc-btn-3">
+                <span class="service__num">03</span>
+                <span class="service__name">Roofing &amp; gutters</span>
+                <span class="service__teaser">Roof installs and repairs, leaks, gutters, waterproofing.</span>
+                <span class="service__plus" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="service__panel" id="svc-3" role="region" aria-labelledby="svc-btn-3">
+              <div class="service__inner">
+                <div class="service__grid">
+                  <figure class="service__media"><img src="assets/images/roofing.webp" alt="Workers installing roof sheets and tiles" width="1400" height="933" loading="lazy"></figure>
+                  <div class="service__detail">
+                    <p>Stop the leak before the next storm. We repair, replace and protect roofs — and make sure the water goes where it should.</p>
+                    <ul>
+                      <li>New roofs &amp; re-roofs</li>
+                      <li>Leak repairs &amp; waterproofing</li>
+                      <li>Gutters, fascia &amp; downpipes</li>
+                    </ul>
+                    <div class="service__actions">
+                      <button class="link-btn" type="button" data-open-quote data-service="Roofing &amp; gutters">Add to a job card</button>
+                      <button class="link-quiet" type="button" data-wa data-wa-message="Hi Cartel Constructions, I need help with a roof or gutters.">Ask on WhatsApp</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="service" data-service-item>
+            <h3>
+              <button class="service__trigger" type="button" aria-expanded="false" aria-controls="svc-4" id="svc-btn-4">
+                <span class="service__num">04</span>
+                <span class="service__name">Electrical wiring</span>
+                <span class="service__teaser">House wiring, DB boards, fault-finding, lights and sockets.</span>
+                <span class="service__plus" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="service__panel" id="svc-4" role="region" aria-labelledby="svc-btn-4">
+              <div class="service__inner">
+                <div class="service__grid">
+                  <figure class="service__media"><img src="assets/images/electrical.webp" alt="Electrician working on wiring" width="1200" height="801" loading="lazy"></figure>
+                  <div class="service__detail">
+                    <p>For new circuits, tripping breakers, a renovation or a full rewire, we plan the wiring neatly and test before we leave.</p>
+                    <ul>
+                      <li>New wiring &amp; rewiring</li>
+                      <li>DB boards &amp; fault-finding</li>
+                      <li>Lights, sockets, switches &amp; fittings</li>
+                    </ul>
+                    <div class="service__actions">
+                      <button class="link-btn" type="button" data-open-quote data-service="Electrical wiring">Add to a job card</button>
+                      <button class="link-quiet" type="button" data-wa data-wa-message="Hi Cartel Constructions, I need an electrician.">Ask on WhatsApp</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="service" data-service-item>
+            <h3>
+              <button class="service__trigger" type="button" aria-expanded="false" aria-controls="svc-5" id="svc-btn-5">
+                <span class="service__num">05</span>
+                <span class="service__name">Solar &amp; backup</span>
+                <span class="service__teaser">Panels, inverters, lithium batteries, backup systems.</span>
+                <span class="service__plus" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="service__panel" id="svc-5" role="region" aria-labelledby="svc-btn-5">
+              <div class="service__inner">
+                <div class="service__grid">
+                  <figure class="service__media"><img src="assets/images/solar.webp" alt="Solar panels on a tiled roof" width="1400" height="1050" loading="lazy"></figure>
+                  <div class="service__detail">
+                    <p>Keep the lights, fridge and Wi-Fi on through load-shedding. We size the system around how your home actually uses power.</p>
+                    <ul>
+                      <li>Solar panels &amp; inverters</li>
+                      <li>Lithium battery backup</li>
+                      <li>Changeover wiring &amp; system checks</li>
+                    </ul>
+                    <div class="service__actions">
+                      <button class="link-btn" type="button" data-open-quote data-service="Solar &amp; backup">Add to a job card</button>
+                      <button class="link-quiet" type="button" data-wa data-wa-message="Hi Cartel Constructions, I would like a solar or backup power quote.">Ask on WhatsApp</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="service" data-service-item>
+            <h3>
+              <button class="service__trigger" type="button" aria-expanded="false" aria-controls="svc-6" id="svc-btn-6">
+                <span class="service__num">06</span>
+                <span class="service__name">Geysers</span>
+                <span class="service__teaser">Solar and electric geysers, repairs, elements, thermostats.</span>
+                <span class="service__plus" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="service__panel" id="svc-6" role="region" aria-labelledby="svc-btn-6">
+              <div class="service__inner">
+                <div class="service__grid">
+                  <figure class="service__media"><img src="assets/images/geyser.webp" alt="Solar water heating system" width="1280" height="960" loading="lazy"></figure>
+                  <div class="service__detail">
+                    <p>No hot water? We repair and replace electric and solar geysers, and talk you through whether a solar upgrade is worth it.</p>
+                    <ul>
+                      <li>Solar &amp; electric geyser installation</li>
+                      <li>Elements, thermostats &amp; valves</li>
+                      <li>Geyser repairs &amp; replacements</li>
+                    </ul>
+                    <div class="service__actions">
+                      <button class="link-btn" type="button" data-open-quote data-service="Geysers">Add to a job card</button>
+                      <button class="link-quiet" type="button" data-wa data-wa-message="Hi Cartel Constructions, I need help with a geyser.">Ask on WhatsApp</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="service" data-service-item>
+            <h3>
+              <button class="service__trigger" type="button" aria-expanded="false" aria-controls="svc-7" id="svc-btn-7">
+                <span class="service__num">07</span>
+                <span class="service__name">Tiling, painting &amp; finishes</span>
+                <span class="service__teaser">Wall and floor tiling, painting, skimming, minor finishes.</span>
+                <span class="service__plus" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="service__panel" id="svc-7" role="region" aria-labelledby="svc-btn-7">
+              <div class="service__inner">
+                <div class="service__grid">
+                  <figure class="service__media"><img src="assets/images/painting.webp" alt="Paint roller applying fresh paint to a wall" width="1200" height="838" loading="lazy"></figure>
+                  <div class="service__detail">
+                    <p>The difference between patched-up and properly finished is usually preparation. We level, prime and protect before the pretty part.</p>
+                    <ul>
+                      <li>Wall &amp; floor tiling</li>
+                      <li>Interior &amp; exterior painting</li>
+                      <li>Skimming, patching &amp; minor finishes</li>
+                    </ul>
+                    <div class="service__actions">
+                      <button class="link-btn" type="button" data-open-quote data-service="Tiling, painting &amp; finishes">Add to a job card</button>
+                      <button class="link-quiet" type="button" data-wa data-wa-message="Hi Cartel Constructions, I would like a quote for tiling, painting or finishes.">Ask on WhatsApp</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="service" data-service-item>
+            <h3>
+              <button class="service__trigger" type="button" aria-expanded="false" aria-controls="svc-8" id="svc-btn-8">
+                <span class="service__num">08</span>
+                <span class="service__name">Windows &amp; doors</span>
+                <span class="service__teaser">Window installation, glazing, door hanging and repairs.</span>
+                <span class="service__plus" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="service__panel" id="svc-8" role="region" aria-labelledby="svc-btn-8">
+              <div class="service__inner">
+                <div class="service__grid">
+                  <figure class="service__media"><img src="assets/images/house.webp" alt="Modern home at dusk with large windows and glass doors" width="1400" height="933" loading="lazy"></figure>
+                  <div class="service__detail">
+                    <p>New frames, better security or a door that finally closes properly — neat fitting and proper sealing make all the difference.</p>
+                    <ul>
+                      <li>New window installation</li>
+                      <li>Aluminium frames &amp; glazing</li>
+                      <li>Door hanging, locks &amp; repairs</li>
+                    </ul>
+                    <div class="service__actions">
+                      <button class="link-btn" type="button" data-open-quote data-service="Windows &amp; doors">Add to a job card</button>
+                      <button class="link-quiet" type="button" data-wa data-wa-message="Hi Cartel Constructions, I need help with windows or doors.">Ask on WhatsApp</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="service" data-service-item>
+            <h3>
+              <button class="service__trigger" type="button" aria-expanded="false" aria-controls="svc-9" id="svc-btn-9">
+                <span class="service__num">09</span>
+                <span class="service__name">Gates, welding &amp; metalwork</span>
+                <span class="service__teaser">Gate installation, motors, burglar bars, carports, custom welding.</span>
+                <span class="service__plus" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="service__panel" id="svc-9" role="region" aria-labelledby="svc-btn-9">
+              <div class="service__inner">
+                <div class="service__grid">
+                  <figure class="service__media"><img src="assets/images/gate.webp" alt="Sliding metal driveway gate fitted between walls" width="1280" height="1024" loading="lazy"></figure>
+                  <div class="service__detail">
+                    <p>From a new sliding gate to burglar bars and a carport frame, we measure, fabricate and fit steelwork that lines up cleanly.</p>
+                    <ul>
+                      <li>Sliding &amp; swing gate installation</li>
+                      <li>Gate motors &amp; automation</li>
+                      <li>Burglar bars, carports &amp; custom welding</li>
+                    </ul>
+                    <div class="service__actions">
+                      <button class="link-btn" type="button" data-open-quote data-service="Gates, welding &amp; metalwork">Add to a job card</button>
+                      <button class="link-quiet" type="button" data-wa data-wa-message="Hi Cartel Constructions, I would like a quote for a gate, welding or metalwork.">Ask on WhatsApp</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="service" data-service-item>
+            <h3>
+              <button class="service__trigger" type="button" aria-expanded="false" aria-controls="svc-10" id="svc-btn-10">
+                <span class="service__num">10</span>
+                <span class="service__name">CCTV &amp; security</span>
+                <span class="service__teaser">CCTV installation, razor wire, electric fencing, alarms.</span>
+                <span class="service__plus" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="service__panel" id="svc-10" role="region" aria-labelledby="svc-btn-10">
+              <div class="service__inner">
+                <div class="service__grid">
+                  <figure class="service__media"><img src="assets/images/security.webp" alt="CCTV security cameras mounted on a wall" width="1200" height="807" loading="lazy"></figure>
+                  <div class="service__detail">
+                    <p>See who is at the gate and make the perimeter harder to cross — cameras, razor wire, electric fencing and alarms installed as one system.</p>
+                    <ul>
+                      <li>CCTV cameras &amp; recorder setup</li>
+                      <li>Razor wire &amp; electric fencing</li>
+                      <li>Alarms, gate buzzers &amp; intercom basics</li>
+                    </ul>
+                    <div class="service__actions">
+                      <button class="link-btn" type="button" data-open-quote data-service="CCTV &amp; security">Add to a job card</button>
+                      <button class="link-quiet" type="button" data-wa data-wa-message="Hi Cartel Constructions, I would like a quote for CCTV or security.">Ask on WhatsApp</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="work section" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <div class="work__head">
+          <div>
+            <p class="eyebrow eyebrow--light">Selected work</p>
+            <h2 class="display reveal" id="work-title">Jobs with a<br>paper trail.</h2>
+          </div>
+          <div class="work__head-side">
+            <p>Sample scopes built to show how a multi-trade job comes together. Every quote lists the trades, the labour and the materials.</p>
+            <div class="work__controls">
+              <button class="round-btn" type="button" data-work-prev aria-label="Previous project">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+              </button>
+              <button class="round-btn" type="button" data-work-next aria-label="Next project">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="work__rail" data-work-rail tabindex="0" role="region" aria-label="Selected projects, scroll horizontally">
+        <article class="project">
+          <div class="project__media">
+            <img src="assets/images/bathroom.webp" alt="Renovated bathroom with glass shower and tiled walls" width="1400" height="933" loading="lazy">
+          </div>
+          <div class="project__meta">
+            <span class="project__where">Hillside</span>
+            <h3>The wet room, redone</h3>
+            <p>Strip-out, new shower and concealed plumbing, full retile, fresh paint and a proper seal around the wet areas.</p>
+            <div class="project__foot">
+              <span class="project__tags">Plumbing · Tiling · Painting</span>
+              <button class="link-btn link-btn--light" type="button" data-open-quote data-services="Plumbing &amp; water|Tiling, painting &amp; finishes">Quote a job like this</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project__media">
+            <img src="assets/images/solar.webp" alt="Solar array on a tiled roof" width="1400" height="1050" loading="lazy">
+          </div>
+          <div class="project__meta">
+            <span class="project__where">Burnside</span>
+            <h3>Sun on the roof</h3>
+            <p>Roof-mounted solar array, inverter and battery backup, wired into the house with a changeover the family can actually use.</p>
+            <div class="project__foot">
+              <span class="project__tags">Solar · Electrical wiring</span>
+              <button class="link-btn link-btn--light" type="button" data-open-quote data-services="Solar &amp; backup|Electrical wiring">Quote a job like this</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project__media">
+            <img src="assets/images/gate.webp" alt="Dark sliding driveway gate between stone and plaster walls" width="1280" height="1024" loading="lazy">
+          </div>
+          <div class="project__meta">
+            <span class="project__where">Belmont</span>
+            <h3>The Belmont line</h3>
+            <p>A new sliding steel gate, motor and a clean run of conduit to the front wall — plus burglar bars on the back windows.</p>
+            <div class="project__foot">
+              <span class="project__tags">Gate installation · Welding · Electrical</span>
+              <button class="link-btn link-btn--light" type="button" data-open-quote data-services="Gates, welding &amp; metalwork|Electrical wiring">Quote a job like this</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project__media">
+            <img src="assets/images/house.webp" alt="Completed modern house at dusk with warm interior lights" width="1400" height="933" loading="lazy">
+          </div>
+          <div class="project__meta">
+            <span class="project__where">Kumalo</span>
+            <h3>A full-house rethink</h3>
+            <p>Extensions, a rewire, two bathroom refits and a complete repaint — run as one scope with one schedule and one point of contact.</p>
+            <div class="project__foot">
+              <span class="project__tags">Building · Electrical · Plumbing · Finishes</span>
+              <button class="link-btn link-btn--light" type="button" data-open-quote data-services="Building &amp; renovations|Electrical wiring|Plumbing &amp; water|Tiling, painting &amp; finishes">Quote a job like this</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project__media">
+            <img src="assets/images/roofing.webp" alt="Crew working on a roof installation" width="1400" height="933" loading="lazy">
+          </div>
+          <div class="project__meta">
+            <span class="project__where">Malindela</span>
+            <h3>Ready for the rains</h3>
+            <p>Leaking roof sheets replaced, new gutters and downpipes fitted, and the ceilings below patched and repainted before the season turned.</p>
+            <div class="project__foot">
+              <span class="project__tags">Roofing · Gutters · Painting</span>
+              <button class="link-btn link-btn--light" type="button" data-open-quote data-services="Roofing &amp; gutters|Tiling, painting &amp; finishes">Quote a job like this</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="wrap work__foot">
+        <p class="work__hint">Drag or scroll sideways to browse</p>
+        <p class="work__count"><span data-work-current>01</span> / 05</p>
+      </div>
+    </section>
+
+    <!-- STANDARD -->
+    <section class="standard section" id="standard" aria-labelledby="standard-title">
+      <div class="wrap standard__grid">
+        <div class="standard__media reveal">
+          <figure>
+            <img src="assets/images/hero.webp" alt="Cartel crew working on a reinforced concrete slab" width="1800" height="1192" loading="lazy">
+          </figure>
+          <aside class="note note--one" aria-label="Our promise about the crew">
+            <span class="note__pin" aria-hidden="true"></span>
+            <p class="note__label">The crew</p>
+            <h3>No vanishing act.</h3>
+            <p>The people who quote your job are the people who show up on site.</p>
+          </aside>
+          <aside class="note note--two" aria-label="Our promise about the quote">
+            <span class="note__pin note__pin--blue" aria-hidden="true"></span>
+            <p class="note__label">The quote</p>
+            <h3>Labour and materials, priced apart.</h3>
+            <p>You can see what you are paying for, line by line, before work starts.</p>
+          </aside>
+        </div>
+
+        <div class="standard__copy">
+          <p class="eyebrow">The standard</p>
+          <h2 class="display reveal" id="standard-title">Good work is<br>mostly good habits.</h2>
+          <p class="lead reveal">You shouldn’t have to chase a contractor for an answer, guess what the final bill will be, or clean up after a crew. We built our process around the things customers complain about.</p>
+          <ol class="standard__list">
+            <li>
+              <span class="standard__mark" aria-hidden="true">1</span>
+              <div>
+                <h3>Before we start</h3>
+                <p>A site visit or WhatsApp video survey, then a written scope with labour and materials separated.</p>
+              </div>
+            </li>
+            <li>
+              <span class="standard__mark" aria-hidden="true">2</span>
+              <div>
+                <h3>While we’re on site</h3>
+                <p>One point of contact, photo updates as the work moves, and a site left tidy at the end of the day.</p>
+              </div>
+            </li>
+            <li>
+              <span class="standard__mark" aria-hidden="true">3</span>
+              <div>
+                <h3>At handover</h3>
+                <p>We walk the job with you, list any snags, fix them, and leave care notes and the guarantee terms in writing.</p>
+              </div>
+            </li>
+          </ol>
+          <button class="btn btn--ink reveal" type="button" data-open-quote>Start a job card</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIASPORA / PRIVATE CLIENT DESK -->
+    <section class="desk" aria-labelledby="desk-title">
+      <div class="wrap desk__grid">
+        <div class="desk__title">
+          <p class="eyebrow eyebrow--light">The remote desk</p>
+          <h2 class="display reveal" id="desk-title">Wherever you are.<br>The house in Kumalo.<br><span>We’re on it.</span></h2>
+        </div>
+        <div class="desk__body">
+          <p>Own a property in Bulawayo but live in Johannesburg, London, Perth or Dubai? We act as your eyes and hands on the ground — and keep everything in writing.</p>
+          <ul class="desk__list">
+            <li><strong>WhatsApp video survey</strong><span>We walk the property with you on camera before quoting.</span></li>
+            <li><strong>Itemised USD quote</strong><span>Labour and materials listed separately, with agreed payment milestones.</span></li>
+            <li><strong>Weekly site updates</strong><span>Photos and short videos, grouped in one chat, so you never have to ask “what’s happening?”</span></li>
+            <li><strong>Key-holder friendly</strong><span>We coordinate with your tenant, agent, neighbour or family.</span></li>
+          </ul>
+          <button class="btn btn--light" type="button" data-wa data-wa-message="Hi Cartel Constructions, I own a property in Bulawayo and live elsewhere. I would like to arrange a video survey.">Book a video survey on WhatsApp</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- AREAS & FAQ -->
+    <section class="local section" id="areas" aria-labelledby="areas-title">
+      <div class="wrap local__grid">
+        <div class="local__areas">
+          <p class="eyebrow">Where we work</p>
+          <h2 class="display reveal" id="areas-title">Bulawayo<br>and around.</h2>
+          <p class="lead">We’re based in Bulawayo and work across the city’s suburbs. Out-of-town jobs are considered by arrangement — just tell us where the property is.</p>
+          <ul class="area-chips" aria-label="Suburbs we serve">
+            <li>Hillside</li><li>Kumalo</li><li>Burnside</li><li>Malindela</li><li>Bellevue</li><li>Belmont</li>
+            <li>Nkulumane</li><li>Pumula</li><li>Cowdray Park</li><li>Mahatshula</li><li>Woodlands</li><li>Matsheumhlope</li>
+          </ul>
+          <p class="area-note">Don’t see your suburb? Ask — the list is a guide, not a border.</p>
+          <button class="btn btn--ghost" type="button" data-wa data-wa-message="Hi Cartel Constructions, do you work in my area? My suburb is:">Check my area on WhatsApp</button>
+        </div>
+
+        <div class="local__faq">
+          <p class="eyebrow">Straight answers</p>
+          <h2 class="display reveal">Questions,<br>answered.</h2>
+          <div class="faq">
+            <details>
+              <summary>Do you supply materials or only labour?</summary>
+              <div class="faq__body"><p>Both. We can quote labour only and work alongside materials you’ve already bought, or supply and install with every material listed separately on the quote.</p></div>
+            </details>
+            <details>
+              <summary>How do quotes work?</summary>
+              <div class="faq__body"><p>Send photos and a short description on WhatsApp. Small jobs can often be priced from that; for bigger work we book a site visit or video walkthrough. You get a written, itemised quote with a clear validity period.</p></div>
+            </details>
+            <details>
+              <summary>How do payments work?</summary>
+              <div class="faq__body"><p>For larger jobs, we agree a deposit and milestone schedule before work starts. Smaller jobs are usually settled on completion. Amounts, payment methods and milestones are all set out on the quote.</p></div>
+            </details>
+            <details>
+              <summary>What guarantee do I get?</summary>
+              <div class="faq__body"><p>The guarantee and what it covers are written into your quote before work begins, so there is no confusion later. If something isn’t right, tell us and we’ll deal with it.</p></div>
+            </details>
+            <details>
+              <summary>Can you handle a rental property or a home I own from abroad?</summary>
+              <div class="faq__body"><p>Yes. We can deal with tenants, agents or family on the ground, send photo and video updates, and agree milestone payments with you in writing. See the remote desk section above.</p></div>
+            </details>
+            <details>
+              <summary>What about urgent repairs?</summary>
+              <div class="faq__body"><p>Message WhatsApp with photos and the suburb. We’ll tell you straight away whether it’s something we can get to quickly or schedule within the normal working week. We don’t promise a 24-hour service unless we can keep it.</p></div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EMAIL CAPTURE / SITE NOTES -->
+    <section class="notes" id="notes" aria-labelledby="notes-title">
+      <div class="wrap notes__grid">
+        <div class="notes__intro">
+          <p class="eyebrow eyebrow--ink">The Site Notes</p>
+          <h2 class="display notes__title reveal" id="notes-title">ONE<br>GOOD<br>EMAIL<br>A MONTH.</h2>
+          <p class="notes__blurb">Rainy-season checks, load-shedding prep, honest cost guides and lessons from site — written for Zimbabwean homes. No spam, no daily noise.</p>
+        </div>
+
+        <div class="notes__docket reveal">
+          <div class="notes__docket-bar" aria-hidden="true">
+            <span>Site Notes sign-up</span><span>Monthly · Free</span>
+          </div>
+
+          <div class="notes__form-wrap" data-news-form-wrap>
+            <form class="news-form" data-newsletter-form novalidate>
+              <div class="field">
+                <label for="notes-email">Your email</label>
+                <input id="notes-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required aria-describedby="notes-email-error">
+                <p class="field-error" id="notes-email-error" data-error-for="email" role="alert"></p>
+              </div>
+              <div class="field">
+                <label for="notes-interest">What do you mostly need?</label>
+                <select id="notes-interest" name="interest">
+                  <option value="Homeowner">I’m a homeowner</option>
+                  <option value="Landlord or agent">I’m a landlord or agent</option>
+                  <option value="Diaspora owner">I own from abroad</option>
+                  <option value="Builder or contractor">I’m a builder or contractor</option>
+                  <option value="Other">Something else</option>
+                </select>
+              </div>
+              <label class="consent">
+                <input type="checkbox" name="consent" value="yes" required aria-describedby="notes-consent-error">
+                <span>Send me about one email a month. I can unsubscribe at any time.</span>
+              </label>
+              <p class="field-error" id="notes-consent-error" data-error-for="consent" role="alert"></p>
+              <div class="hp-field" aria-hidden="true">
+                <label for="notes-company">Leave this empty</label>
+                <input id="notes-company" name="company" type="text" tabindex="-1" autocomplete="off">
+              </div>
+              <button class="btn btn--ink btn--wide" type="submit">Send me Site Notes</button>
+              <p class="fine-print">We use your email only for Site Notes. Read the <a href="#privacy">privacy note</a>; unsubscribe any time.</p>
+            </form>
+
+            <div class="news-success" data-newsletter-success hidden tabindex="-1">
+              <span class="news-success__tick" aria-hidden="true">✓</span>
+              <h3 data-newsletter-title>You’re on the list.</h3>
+              <p data-newsletter-message>Keep an eye on your inbox — the next issue of Site Notes is on its way.</p>
+              <button class="link-btn" type="button" data-newsletter-reset>Use a different email</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOCIAL -->
+    <section class="social" id="follow" aria-labelledby="social-title">
+      <div class="wrap">
+        <div class="social__head">
+          <h2 class="display reveal" id="social-title">More from the site.</h2>
+          <p>The work happens between quotes. Follow the build, or just message us.</p>
+        </div>
+        <ul class="social__grid" aria-label="Cartel Constructions social media">
+          <li>
+            <a class="social-card" href="#" data-social="facebook" rel="noopener">
+              <span class="social-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32"><path d="M18.6 29V17.2h4l.6-4.6h-4.6V9.7c0-1.3.4-2.2 2.3-2.2h2.5V3.4c-.4-.1-1.9-.2-3.6-.2-3.6 0-6 2.2-6 6.1v3.3H9.7v4.6h4.1V29h4.8z"/></svg>
+              </span>
+              <span class="social-card__text"><strong>Facebook</strong><small>Project albums &amp; updates</small></span>
+              <span class="social-card__go" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a class="social-card" href="#" data-social="instagram" rel="noopener">
+              <span class="social-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" class="icon-stroke"><rect x="4" y="4" width="24" height="24" rx="7"/><circle cx="16" cy="16" r="5.6"/><circle cx="23.2" cy="8.9" r="1.2" fill="currentColor" stroke="none"/></svg>
+              </span>
+              <span class="social-card__text"><strong>Instagram</strong><small>Before &amp; after, on site</small></span>
+              <span class="social-card__go" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a class="social-card" href="#" data-social="tiktok" rel="noopener">
+              <span class="social-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32"><path d="M22.5 4c.6 3.2 2.7 5.4 6 5.7v4c-2.3.1-4.4-.7-6-2v8.8c0 5.6-4.1 9.5-9.4 9.5-4.8 0-8.6-3.5-8.6-8.3 0-4.9 4.2-8.6 9.5-8V18c-2.8-.5-5.2 1.3-5.2 4 0 2.4 1.9 4.1 4.2 4.1 2.6 0 4.5-1.8 4.5-4.9V4h5z"/></svg>
+              </span>
+              <span class="social-card__text"><strong>TikTok</strong><small>30-second site tours</small></span>
+              <span class="social-card__go" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a class="social-card social-card--wa" href="#" data-wa data-wa-message="Hi Cartel Constructions, I found you on your website and would like to ask about a job.">
+              <span class="social-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.3.7 4.5 1.9 6.3L4 29l8-2.1c1.7.9 3.6 1.4 5.7 1.4 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.7c-1.8 0-3.5-.5-5-1.4l-.6-.4-4.7 1.2 1.3-4.6-.4-.7c-1-1.5-1.5-3.2-1.5-5 0-5.5 4.4-9.9 9.9-9.9s9.9 4.4 9.9 9.9-4.5 10.9-8.9 10.9z"/><path d="M12.6 9.6c-.3-.7-.6-.7-.9-.7h-.8c-.3 0-.7.1-1.1.5-.4.4-1.4 1.4-1.4 3.4s1.5 3.9 1.7 4.2c.2.3 2.9 4.6 7.2 6.3 3.6 1.4 4.3 1.1 5.1 1 .8-.1 2.5-1 2.8-2 .3-1 .3-1.8.2-2-.1-.2-.4-.3-.8-.5l-3-1.4c-.4-.2-.7-.2-1 .2-.3.4-1.1 1.4-1.3 1.7-.2.3-.5.3-.9.1-.4-.2-1.8-.7-3.4-2.1-1.3-1.1-2.1-2.5-2.4-2.9-.2-.4 0-.6.2-.8l.7-.8c.2-.3.3-.5.4-.8.1-.3.1-.6-.1-1l-1.4-3z"/></svg>
+              </span>
+              <span class="social-card__text"><strong>WhatsApp</strong><small>Quotes, photos, questions</small></span>
+              <span class="social-card__go" aria-hidden="true">↗</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CLOSING -->
+    <section class="closing" id="contact" aria-labelledby="closing-title">
+      <div class="wrap closing__grid">
+        <div>
+          <p class="eyebrow eyebrow--ink">Start here</p>
+          <h2 class="display reveal" id="closing-title">Send the photos.<br>We’ll send the scope.</h2>
+        </div>
+        <div class="closing__body">
+          <p>Tell us what needs sorting, where the property is, and when you’d like the work done. We’ll reply with the next step — usually a quick question or a time to visit.</p>
+          <div class="closing__actions">
+            <button class="btn btn--ink" type="button" data-open-quote>Start a job card</button>
+            <button class="btn btn--outline-ink" type="button" data-wa data-wa-message="Hi Cartel Constructions, I would like to talk about a job.">WhatsApp us</button>
+            <a class="closing__phone" href="#" data-phone>+263 78 000 0000</a>
+          </div>
+          <p class="closing__hours">Mon–Fri, 7am–5pm · Sat, 8am–1pm · Bulawayo, Zimbabwe</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__grid">
+      <div class="footer__brand">
+        <a class="brand brand--light" href="#top">
+          <span class="brand__mark" aria-hidden="true">C</span>
+          <span class="brand__text">Cartel <span>Constructions</span></span>
+        </a>
+        <p>One crew. Every trade. Bulawayo, Zimbabwe.</p>
+        <div class="footer__social" aria-label="Social links">
+          <a href="#" data-social="facebook" aria-label="Cartel Constructions on Facebook" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M18.6 29V17.2h4l.6-4.6h-4.6V9.7c0-1.3.4-2.2 2.3-2.2h2.5V3.4c-.4-.1-1.9-.2-3.6-.2-3.6 0-6 2.2-6 6.1v3.3H9.7v4.6h4.1V29h4.8z"/></svg></a>
+          <a href="#" data-social="instagram" aria-label="Cartel Constructions on Instagram" rel="noopener"><svg viewBox="0 0 32 32" class="icon-stroke" aria-hidden="true"><rect x="4" y="4" width="24" height="24" rx="7"/><circle cx="16" cy="16" r="5.6"/><circle cx="23.2" cy="8.9" r="1.2" fill="currentColor" stroke="none"/></svg></a>
+          <a href="#" data-social="tiktok" aria-label="Cartel Constructions on TikTok" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M22.5 4c.6 3.2 2.7 5.4 6 5.7v4c-2.3.1-4.4-.7-6-2v8.8c0 5.6-4.1 9.5-9.4 9.5-4.8 0-8.6-3.5-8.6-8.3 0-4.9 4.2-8.6 9.5-8V18c-2.8-.5-5.2 1.3-5.2 4 0 2.4 1.9 4.1 4.2 4.1 2.6 0 4.5-1.8 4.5-4.9V4h5z"/></svg></a>
+          <a href="#" data-wa data-wa-message="Hi Cartel Constructions, I would like to ask about a job." aria-label="Chat with Cartel Constructions on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.3.7 4.5 1.9 6.3L4 29l8-2.1c1.7.9 3.6 1.4 5.7 1.4 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.7c-1.8 0-3.5-.5-5-1.4l-.6-.4-4.7 1.2 1.3-4.6-.4-.7c-1-1.5-1.5-3.2-1.5-5 0-5.5 4.4-9.9 9.9-9.9s9.9 4.4 9.9 9.9-4.5 10.9-8.9 10.9z"/><path d="M12.6 9.6c-.3-.7-.6-.7-.9-.7h-.8c-.3 0-.7.1-1.1.5-.4.4-1.4 1.4-1.4 3.4s1.5 3.9 1.7 4.2c.2.3 2.9 4.6 7.2 6.3 3.6 1.4 4.3 1.1 5.1 1 .8-.1 2.5-1 2.8-2 .3-1 .3-1.8.2-2-.1-.2-.4-.3-.8-.5l-3-1.4c-.4-.2-.7-.2-1 .2-.3.4-1.1 1.4-1.3 1.7-.2.3-.5.3-.9.1-.4-.2-1.8-.7-3.4-2.1-1.3-1.1-2.1-2.5-2.4-2.9-.2-.4 0-.6.2-.8l.7-.8c.2-.3.3-.5.4-.8.1-.3.1-.6-.1-1l-1.4-3z"/></svg></a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h3>Explore</h3>
+        <a href="#services">Trades</a>
+        <a href="#work">Selected work</a>
+        <a href="#standard">The standard</a>
+        <a href="#notes">Site Notes</a>
+      </div>
+      <div class="footer__col">
+        <h3>Contact</h3>
+        <a href="#" data-phone>+263 78 000 0000</a>
+        <a href="#" data-email>hello@cartelconstructions.co.zw</a>
+        <button class="footer__linkbtn" type="button" data-open-quote>Start a job card</button>
+        <p>Mon–Fri 7am–5pm<br>Sat 8am–1pm</p>
+      </div>
+      <div class="footer__col">
+        <h3>Popular trades</h3>
+        <button class="footer__linkbtn" type="button" data-open-quote data-service="Plumbing &amp; water">Plumbing &amp; water</button>
+        <button class="footer__linkbtn" type="button" data-open-quote data-service="Electrical wiring">Electrical wiring</button>
+        <button class="footer__linkbtn" type="button" data-open-quote data-service="Gates, welding &amp; metalwork">Gate installation</button>
+        <button class="footer__linkbtn" type="button" data-open-quote data-service="Solar &amp; backup">Solar &amp; backup</button>
+      </div>
+    </div>
+
+    <div class="wrap footer__bottom">
+      <p>© <span data-year>2026</span> Cartel Constructions, Bulawayo. Preview site: contact details, project names and photography are placeholders.</p>
+      <p id="privacy">Privacy note: this preview stores no personal data. Connect your email tool and add a full privacy policy before launch.</p>
+    </div>
+  </footer>
+
+  <!-- MOBILE BOTTOM BAR -->
+  <div class="mobile-bar" aria-label="Quick contact">
+    <a href="#" data-phone>Call</a>
+    <button type="button" data-wa data-wa-message="Hi Cartel Constructions, I would like to ask about a job.">WhatsApp</button>
+    <button type="button" class="mobile-bar__quote" data-open-quote>Get a quote</button>
+  </div>
+
+  <!-- QUOTE DRAWER -->
+  <dialog class="drawer" id="quote-drawer" aria-labelledby="drawer-title">
+    <div class="drawer__top">
+      <div>
+        <p class="eyebrow">Job card</p>
+        <h2 class="display" id="drawer-title">Tell us what<br>needs sorting.</h2>
+      </div>
+      <button class="drawer__close" type="button" data-close-quote aria-label="Close quote form">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+
+    <div class="drawer__body">
+      <form class="quote-form" data-quote-form novalidate>
+        <fieldset class="services-picks">
+          <legend>What do you need? <span>Pick one or more</span></legend>
+          <div class="chips">
+            <label class="chip"><input type="checkbox" name="services" value="Building &amp; renovations"><span>Building &amp; renovations</span></label>
+            <label class="chip"><input type="checkbox" name="services" value="Plumbing &amp; water"><span>Plumbing &amp; water</span></label>
+            <label class="chip"><input type="checkbox" name="services" value="Roofing &amp; gutters"><span>Roofing &amp; gutters</span></label>
+            <label class="chip"><input type="checkbox" name="services" value="Electrical wiring"><span>Electrical wiring</span></label>
+            <label class="chip"><input type="checkbox" name="services" value="Solar &amp; backup"><span>Solar &amp; backup</span></label>
+            <label class="chip"><input type="checkbox" name="services" value="Geysers"><span>Geysers</span></label>
+            <label class="chip"><input type="checkbox" name="services" value="Tiling, painting &amp; finishes"><span>Tiling, painting &amp; finishes</span></label>
+            <label class="chip"><input type="checkbox" name="services" value="Windows &amp; doors"><span>Windows &amp; doors</span></label>
+            <label class="chip"><input type="checkbox" name="services" value="Gates, welding &amp; metalwork"><span>Gates, welding &amp; metalwork</span></label>
+            <label class="chip"><input type="checkbox" name="services" value="CCTV &amp; security"><span>CCTV &amp; security</span></label>
+            <label class="chip"><input type="checkbox" name="services" value="Something else"><span>Something else</span></label>
+          </div>
+          <p class="field-error" data-error-for="services" role="alert"></p>
+        </fieldset>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="q-name">Your name</label>
+            <input id="q-name" name="name" type="text" autocomplete="name" required aria-describedby="q-name-error">
+            <p class="field-error" id="q-name-error" data-error-for="name" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="q-phone">Phone / WhatsApp</label>
+            <input id="q-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="077 123 4567" required aria-describedby="q-phone-error">
+            <p class="field-error" id="q-phone-error" data-error-for="phone" role="alert"></p>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="q-area">Suburb or area</label>
+            <input id="q-area" name="area" type="text" autocomplete="address-level2" placeholder="Kumalo" required aria-describedby="q-area-error">
+            <p class="field-error" id="q-area-error" data-error-for="area" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="q-property">Property type</label>
+            <select id="q-property" name="property">
+              <option value="House">House</option>
+              <option value="Rental property">Rental property</option>
+              <option value="New build">New build</option>
+              <option value="Business or industrial">Business or industrial</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="q-email">Email <span class="optional">optional</span></label>
+          <input id="q-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="For a written quote or follow-up">
+        </div>
+
+        <div class="field">
+          <label for="q-notes">What needs doing?</label>
+          <textarea id="q-notes" name="notes" rows="3" placeholder="Tell us about the property, the problem or the deadline."></textarea>
+        </div>
+
+        <button class="btn btn--orange btn--wide" type="submit">Create my job card</button>
+        <p class="fine-print">No data is sent or stored by this preview form. You can copy the finished message into WhatsApp.</p>
+      </form>
+
+      <div class="quote-result" data-quote-result hidden>
+        <p class="quote-result__title" data-result-title tabindex="-1">Your job card is ready.</p>
+        <pre class="quote-result__text" data-result-text></pre>
+        <p class="quote-result__note" data-result-note></p>
+        <div class="quote-result__actions">
+          <button class="btn btn--orange" type="button" data-result-wa>Open WhatsApp</button>
+          <button class="btn btn--ghost-ink" type="button" data-copy-result>Copy message</button>
+          <button class="link-quiet" type="button" data-edit-quote>Edit details</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+</body>
+</html>
