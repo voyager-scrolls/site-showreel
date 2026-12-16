@@ -1310,31 +1310,6 @@ ul {
   color: var(--muted);
 }
 
-.grid-label {
-  grid-column: 1 / -1;
-  display: flex;
-  align-items: baseline;
-  gap: 10px 22px;
-  flex-wrap: wrap;
-  margin-top: clamp(6px, 1vw, 16px);
-  padding-top: 20px;
-  border-top: 2px solid var(--ink);
-}
-
-.grid-label h3 {
-  font-size: clamp(1.45rem, 2.3vw, 2rem);
-  font-weight: 800;
-  font-stretch: 114%;
-  letter-spacing: -0.03em;
-  line-height: 1;
-}
-
-.grid-label p {
-  margin-left: auto;
-  font-size: 0.88rem;
-  color: var(--muted);
-}
-
 /* --------------------------------------------------------------------------
    Notes
    -------------------------------------------------------------------------- */
@@ -1671,15 +1646,6 @@ ul {
   .grid {
     grid-template-columns: 1fr;
     gap: 40px;
-  }
-
-  .grid-label {
-    margin-top: 4px;
-  }
-
-  .grid-label p {
-    margin-left: 0;
-    flex-basis: 100%;
   }
 
   .latest__strip {

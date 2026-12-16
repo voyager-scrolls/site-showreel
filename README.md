@@ -1,6 +1,6 @@
 # Site Showreel
 
-**A working showreel of every site direction built in the workshop so far — kept in public.**
+**A working showreel of the site directions built in the workshop — kept in public.**
 
 [Open the gallery](https://voyager-scrolls.github.io/site-showreel/) · [View the source](https://github.com/voyager-scrolls/site-showreel)
 
@@ -17,8 +17,8 @@ Each demo lives in its own self-contained folder: static HTML, CSS and JavaScrip
 | **03** | [Night Shift](https://voyager-scrolls.github.io/site-showreel/demos/03-night-shift/) | `demos/03-night-shift/` | Dark, cinematic Cartel Constructions direction: full-bleed dusk hero, Bodoni Moda + Manrope, floating glass dock, hover-preview capabilities and private-client desk. |
 | **02** | [Open Site](https://voyager-scrolls.github.io/site-showreel/demos/02-open-site/) | `demos/02-open-site/` | Light, gallery-led Cartel Constructions direction: giant CARTEL wordmark behind floating photo cards, drag work rail, Site Notes email capture and quote drawer. |
 | **01** | [The Job Card](https://voyager-scrolls.github.io/site-showreel/demos/01-job-card/) | `demos/01-job-card/` | The original worksite editorial cut for Cartel Constructions: Anton typography, warm paper, safety orange, quick-pick quote card. |
-| **06** | [Matobo House](https://voyager-scrolls.github.io/site-showreel/demos/06-matobo-house/) | `demos/06-matobo-house/` | Hospitality concept for a fourteen-room house in Bulawayo: Instrument Serif, dot-field hero with Vanta, availability bar and a slower pace. |
-| **07** | [72 Seconds](https://voyager-scrolls.github.io/site-showreel/demos/07-72-seconds/) | `demos/07-72-seconds/` | Science microsite about the Wow! signal: dark editorial layout, an interactive canvas waterfall chart and a clear explanation of `6EQUJ5`. |
+
+Five demos in total: the latest agency cut and four earlier directions for Cartel Constructions.
 
 ---
 
@@ -41,9 +41,7 @@ site-showreel/
     ├── 02-open-site/
     ├── 03-night-shift/
     ├── 04-plot-twist/
-    ├── 05-consider-it-handled/
-    ├── 06-matobo-house/
-    └── 07-72-seconds/
+    └── 05-consider-it-handled/
 ```
 
 The gallery links use relative paths, so the whole thing works locally or under any subfolder on GitHub Pages.
@@ -99,10 +97,9 @@ The live gallery is served by **GitHub Pages** from the `main` branch, repositor
 
 Third-party code and fonts remain under their own licences:
 
-- **Fonts** — Archivo, Anton, IBM Plex Sans, IBM Plex Mono, Bodoni Moda, Instrument Serif and Manrope are distributed under the SIL Open Font License 1.1 and self-hosted in the demo folders. The gallery uses Archivo.
+- **Fonts** — Archivo, Anton, IBM Plex Sans, Bodoni Moda, Instrument Serif and Manrope are distributed under the SIL Open Font License 1.1 and self-hosted in the demo folders. The gallery uses Archivo.
 - **GSAP + ScrollTrigger** — GreenSock, used under GreenSock's standard licence.
 - **Lenis** — Darkroom Engineering, MIT licence.
-- **Vanta.js + three.js** — MIT licence (used only in Matobo House).
 - **Flowfast / Google Flow** — handover imagery in the Cartel Construction Agency demo was generated locally with Flowfast's new Flow image wire. Flowfast is an unofficial open-source tool, not affiliated with Google.
 
 No open-source licence is attached to the demo code and original written/design work in this repository unless one is added later. If you reuse something, credit is appreciated.
